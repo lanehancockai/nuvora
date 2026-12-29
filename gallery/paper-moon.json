@@ -1,0 +1,224 @@
+{
+ "name": "Paper Moon Tea Room",
+ "about": "Three paper moons over one low table, shoes off",
+ "style": "Japandi calm",
+ "gallery": true,
+ "size": {
+  "W": 15,
+  "L": 15,
+  "H": 9
+ },
+ "openings": [
+  {
+   "id": "door",
+   "kind": "door",
+   "wall": "S",
+   "from": 11,
+   "wide": 3,
+   "high": 6.8
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "wall": "E",
+   "from": 3.4,
+   "wide": 8,
+   "sill": 1,
+   "high": 6.2
+  }
+ ],
+ "look": {
+  "N": "#ddd2be",
+  "W": "#ddd2be",
+  "E": "#ddd2be",
+  "Nst": "#ddd2be",
+  "Wst": "#ddd2be",
+  "Est": "#ddd2be",
+  "Sst": "#ddd2be",
+  "plankColor": "#ddd2be",
+  "Nfin": "lime",
+  "Wfin": "lime",
+  "Efin": "lime",
+  "plank": "lime",
+  "doorC": "#a57d50",
+  "closetC": "#a57d50",
+  "trim": "#c4a47a",
+  "base": "#c4a47a",
+  "floor": "white",
+  "ceiling": "#efe7d8",
+  "lights": "none",
+  "smooth": true
+ },
+ "items": [
+  [
+   "s_shag",
+   0,
+   0,
+   0,
+   {
+    "w": 10,
+    "d": 10
+   }
+  ],
+  [
+   "s_tea",
+   0,
+   0,
+   0,
+   {
+    "w": 5.4,
+    "d": 3
+   }
+  ],
+  [
+   "g_fcush",
+   -1.4,
+   2.5,
+   180,
+   {
+    "color": "#6d7350"
+   }
+  ],
+  [
+   "g_fcush",
+   1.4,
+   2.5,
+   180,
+   {
+    "color": "#c9b08c"
+   }
+  ],
+  [
+   "g_fcush",
+   -1.4,
+   -2.5,
+   0,
+   {
+    "color": "#a5562e"
+   }
+  ],
+  [
+   "g_fcush",
+   1.4,
+   -2.5,
+   0,
+   {
+    "color": "#6d7350"
+   }
+  ],
+  [
+   "g_fcush",
+   -3.8,
+   0,
+   90,
+   {
+    "color": "#c9b08c"
+   }
+  ],
+  [
+   "g_fcush",
+   3.8,
+   0,
+   270,
+   {
+    "color": "#a5562e"
+   }
+  ],
+  [
+   "s_paper",
+   -2.9,
+   -0.6,
+   0,
+   {
+    "w": 2.6,
+    "d": 2.6,
+    "h": 2.8
+   }
+  ],
+  [
+   "s_paper",
+   0.5,
+   0.5,
+   0,
+   {
+    "w": 3.8,
+    "d": 3.8,
+    "h": 4
+   }
+  ],
+  [
+   "s_paper",
+   3.6,
+   -0.9,
+   0,
+   {
+    "w": 1.9,
+    "d": 1.9,
+    "h": 2
+   }
+  ],
+  [
+   "s_shoji",
+   -4.1,
+   -6.5,
+   0
+  ],
+  [
+   "s_record",
+   2.4,
+   -6.7,
+   0,
+   {
+    "color": "#a9794b"
+   }
+  ],
+  [
+   "twigs",
+   0.6,
+   -6.7,
+   0
+  ],
+  [
+   "pinebonsai",
+   0,
+   0,
+   0
+  ],
+  [
+   "g_floorlamp",
+   -6.6,
+   3.5,
+   0
+  ],
+  [
+   "s_olive",
+   6,
+   -6,
+   0,
+   {
+    "h": 7.4
+   }
+  ],
+  [
+   "s_vases",
+   -6.6,
+   0,
+   90,
+   {
+    "color": "#8b7a62"
+   }
+  ],
+  [
+   "s_weave",
+   -7.425,
+   -2.6,
+   90,
+   {
+    "color": "#c9a57a",
+    "wall": "W",
+    "y": 3
+   }
+  ]
+ ],
+ "note": "An original idea, not a real room. Change any size to match your space."
+}

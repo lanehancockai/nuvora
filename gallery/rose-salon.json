@@ -1,0 +1,217 @@
+{
+ "name": "Rose Salon",
+ "about": "Twelve foot walls, blush curves and a tall gold arch",
+ "style": "Paris apartment",
+ "gallery": true,
+ "size": {
+  "W": 19,
+  "L": 17,
+  "H": 12
+ },
+ "openings": [
+  {
+   "id": "door",
+   "kind": "door",
+   "wall": "S",
+   "from": 14.6,
+   "wide": 3,
+   "high": 6.8
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "wall": "E",
+   "from": 2.2,
+   "wide": 4,
+   "sill": 1.2,
+   "high": 8.6
+  },
+  {
+   "id": "windowb",
+   "kind": "window",
+   "wall": "E",
+   "from": 9.6,
+   "wide": 4,
+   "sill": 1.2,
+   "high": 8.6
+  }
+ ],
+ "look": {
+  "N": "#e2dacb",
+  "W": "#e2dacb",
+  "E": "#e2dacb",
+  "Nst": "#e2dacb",
+  "Wst": "#e2dacb",
+  "Est": "#e2dacb",
+  "Sst": "#e2dacb",
+  "plankColor": "#e2dacb",
+  "Nfin": "paint",
+  "Wfin": "paint",
+  "Efin": "paint",
+  "plank": "cover",
+  "doorC": "#ece6da",
+  "closetC": "#ece6da",
+  "trim": "#f2ede2",
+  "base": "#f2ede2",
+  "floor": "herring",
+  "ceiling": "#f3eee4",
+  "lights": "none",
+  "smooth": true
+ },
+ "items": [
+  [
+   "s_fire",
+   0,
+   -7.65,
+   0,
+   {
+    "color": "#f2ede4",
+    "h": 11.9,
+    "w": 6
+   }
+  ],
+  [
+   "s_arch",
+   -6.2,
+   -7.9,
+   0,
+   {
+    "h": 9,
+    "w": 4
+   }
+  ],
+  [
+   "credenza",
+   6,
+   -7.75,
+   0,
+   {
+    "color": "#5f3d28"
+   }
+  ],
+  [
+   "brasscone",
+   4.3,
+   -7.8,
+   0
+  ],
+  [
+   "twigs",
+   7.3,
+   -7.7,
+   0
+  ],
+  [
+   "s_abstract",
+   6,
+   -8.425,
+   0,
+   {
+    "color": "#c79a8b",
+    "h": 6,
+    "w": 4.6,
+    "wall": "N",
+    "y": 4.2
+   }
+  ],
+  [
+   "g_rcream",
+   0,
+   0.4,
+   90,
+   {
+    "w": 9.5,
+    "d": 13
+   }
+  ],
+  [
+   "s_curve",
+   0,
+   4.2,
+   180,
+   {
+    "color": "#c79a8b",
+    "w": 8.6
+   }
+  ],
+  [
+   "s_travtable",
+   0,
+   0.4,
+   0,
+   {
+    "color": "#e6dac6",
+    "w": 4.6
+   }
+  ],
+  [
+   "s_boucchair",
+   -4.9,
+   -1.6,
+   55
+  ],
+  [
+   "s_boucchair",
+   4.9,
+   -1.6,
+   305
+  ],
+  [
+   "s_cafe",
+   -5.8,
+   4.2,
+   0,
+   {
+    "h": 1.9,
+    "w": 1.6,
+    "d": 1.6
+   }
+  ],
+  [
+   "orchid",
+   -5.8,
+   4.2,
+   0
+  ],
+  [
+   "g_arclamp",
+   5.9,
+   2.8,
+   200
+  ],
+  [
+   "armlight",
+   0,
+   0.4,
+   0,
+   {
+    "w": 6,
+    "d": 3,
+    "h": 3.6
+   }
+  ],
+  [
+   "s_olive",
+   7.7,
+   6.7,
+   0,
+   {
+    "h": 8.6,
+    "color": "#e3d8c6"
+   }
+  ],
+  [
+   "g_cello",
+   -8.2,
+   -2.6,
+   70
+  ],
+  [
+   "bookstack",
+   -0.8,
+   0.4,
+   0
+  ]
+ ],
+ "note": "An original idea, not a real room. Change any size to match your space."
+}

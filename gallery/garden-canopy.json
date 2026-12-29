@@ -1,0 +1,215 @@
+{
+ "name": "Garden Canopy",
+ "about": "A linen canopy, sage doors and a chair for the morning",
+ "style": "Garden cottage",
+ "gallery": true,
+ "size": {
+  "W": 17,
+  "L": 18,
+  "H": 10
+ },
+ "openings": [
+  {
+   "id": "door",
+   "kind": "door",
+   "wall": "S",
+   "from": 12.8,
+   "wide": 3,
+   "high": 6.8
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "wall": "E",
+   "from": 3.4,
+   "wide": 4.2,
+   "sill": 1.8,
+   "high": 6
+  },
+  {
+   "id": "windowb",
+   "kind": "window",
+   "wall": "E",
+   "from": 10.2,
+   "wide": 4.2,
+   "sill": 1.8,
+   "high": 6
+  }
+ ],
+ "look": {
+  "N": "#ece4d3",
+  "W": "#ece4d3",
+  "E": "#ece4d3",
+  "Nst": "#ece4d3",
+  "Wst": "#ece4d3",
+  "Est": "#ece4d3",
+  "Sst": "#ece4d3",
+  "plankColor": "#ece4d3",
+  "Nfin": "bead",
+  "Wfin": "bead",
+  "Efin": "bead",
+  "plank": "bead",
+  "doorC": "#8f9b7c",
+  "closetC": "#8f9b7c",
+  "trim": "#f3eee2",
+  "base": "#f3eee2",
+  "floor": "oak",
+  "ceiling": "#f5f0e5",
+  "lights": "none",
+  "smooth": true
+ },
+ "items": [
+  [
+   "s_canopy",
+   0,
+   -5.2,
+   0,
+   {
+    "h": 8.4,
+    "color": "#d9b3a4"
+   }
+  ],
+  [
+   "g_rrose",
+   0,
+   -2,
+   0,
+   {
+    "w": 13,
+    "d": 10
+   }
+  ],
+  [
+   "s_flute",
+   -4.7,
+   -8,
+   0,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "s_flute",
+   4.7,
+   -8,
+   0,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "pleatlamp",
+   -4.7,
+   -8,
+   0
+  ],
+  [
+   "pleatlamp",
+   4.7,
+   -8,
+   0
+  ],
+  [
+   "s_bench",
+   0,
+   0.3,
+   0,
+   {
+    "color": "#9ba487",
+    "w": 5
+   }
+  ],
+  [
+   "s_boucchair",
+   5.4,
+   4.4,
+   235,
+   {
+    "color": "#e6d3c5"
+   }
+  ],
+  [
+   "g_pouf",
+   2.7,
+   5.4,
+   0,
+   {
+    "color": "#c79a8b"
+   }
+  ],
+  [
+   "floorlamp",
+   7.4,
+   6,
+   0
+  ],
+  [
+   "g_blankets",
+   7.2,
+   1.7,
+   0
+  ],
+  [
+   "s_arch",
+   -7.9,
+   3.7,
+   90,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "g_upright",
+   -7.45,
+   -0.6,
+   90,
+   {}
+  ],
+  [
+   "g_pbench",
+   -5.6,
+   -0.6,
+   90
+  ],
+  [
+   "g_olive",
+   7.2,
+   -7,
+   0,
+   {
+    "h": 7
+   }
+  ],
+  [
+   "g_pampas",
+   -7.4,
+   -5.6,
+   0
+  ],
+  [
+   "s_basket",
+   0,
+   4,
+   0,
+   {
+    "w": 3,
+    "d": 3,
+    "h": 3.4,
+    "color": "#c9a26a"
+   }
+  ],
+  [
+   "goldframe",
+   -8.44,
+   -0.6,
+   90,
+   {
+    "w": 3.4,
+    "h": 3,
+    "wall": "W",
+    "y": 5
+   }
+  ]
+ ],
+ "note": "An original idea, not a real room. Change any size to match your space."
+}

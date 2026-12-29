@@ -1,0 +1,321 @@
+{
+ "name": "Salt Air Kitchen",
+ "about": "Sea blue cabinets, white boards and one long table",
+ "style": "Quiet coast",
+ "gallery": true,
+ "size": {
+  "W": 22,
+  "L": 18,
+  "H": 10
+ },
+ "openings": [
+  {
+   "id": "door",
+   "kind": "door",
+   "wall": "S",
+   "from": 17.8,
+   "wide": 3,
+   "high": 6.8
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "wall": "E",
+   "from": 5,
+   "wide": 8,
+   "sill": 2,
+   "high": 5.8
+  }
+ ],
+ "look": {
+  "N": "#efeade",
+  "W": "#efeade",
+  "E": "#efeade",
+  "Nst": "#eee9dd",
+  "Wst": "#efeade",
+  "Est": "#efeade",
+  "Sst": "#efeade",
+  "plankColor": "#efeade",
+  "Nfin": "tile",
+  "Wfin": "bead",
+  "Efin": "bead",
+  "plank": "bead",
+  "doorC": "#f3efe6",
+  "closetC": "#f3efe6",
+  "trim": "#f7f3ea",
+  "base": "#f7f3ea",
+  "floor": "white",
+  "ceiling": "#f7f4ec",
+  "lights": "none",
+  "smooth": true
+ },
+ "items": [
+  [
+   "s_fridge",
+   -9.4,
+   -7.9,
+   0,
+   {
+    "color": "#7f95a3"
+   }
+  ],
+  [
+   "s_counter",
+   -4.9,
+   -7.95,
+   0,
+   {
+    "w": 5.8,
+    "color": "#7f95a3"
+   }
+  ],
+  [
+   "s_range",
+   -0.2,
+   -7.95,
+   0,
+   {
+    "h": 9.9,
+    "color": "#efe9dd"
+   }
+  ],
+  [
+   "s_counter",
+   6.2,
+   -7.95,
+   0,
+   {
+    "w": 9.2,
+    "color": "#7f95a3"
+   }
+  ],
+  [
+   "wallshelf",
+   -4.9,
+   -8.625,
+   0,
+   {
+    "w": 4.8,
+    "color": "#c9a878",
+    "wall": "N",
+    "y": 5.4
+   }
+  ],
+  [
+   "wallshelf",
+   5.8,
+   -8.625,
+   0,
+   {
+    "w": 6.6,
+    "color": "#c9a878",
+    "wall": "N",
+    "y": 5.4
+   }
+  ],
+  [
+   "s_island",
+   -2.6,
+   -1.8,
+   0,
+   {
+    "w": 8.4,
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "g_barstool",
+   -5.4,
+   0.1,
+   180,
+   {
+    "color": "#8a9ba6"
+   }
+  ],
+  [
+   "g_barstool",
+   -3.5,
+   0.1,
+   180,
+   {
+    "color": "#8a9ba6"
+   }
+  ],
+  [
+   "g_barstool",
+   -1.6,
+   0.1,
+   180,
+   {
+    "color": "#8a9ba6"
+   }
+  ],
+  [
+   "g_barstool",
+   0.3,
+   0.1,
+   180,
+   {
+    "color": "#8a9ba6"
+   }
+  ],
+  [
+   "s_basket",
+   -4.8,
+   -1.8,
+   0,
+   {
+    "w": 2,
+    "d": 2,
+    "h": 4
+   }
+  ],
+  [
+   "s_basket",
+   -0.6,
+   -1.8,
+   0,
+   {
+    "w": 2,
+    "d": 2,
+    "h": 4
+   }
+  ],
+  [
+   "g_rsky",
+   5.6,
+   4,
+   90,
+   {
+    "w": 7.5,
+    "d": 10
+   }
+  ],
+  [
+   "s_farm",
+   5.6,
+   4,
+   0,
+   {
+    "w": 7.6,
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "s_wish",
+   3.3999999999999995,
+   6.1,
+   180,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "s_wish",
+   3.3999999999999995,
+   1.9,
+   0,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "s_wish",
+   5.6,
+   6.1,
+   180,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "s_wish",
+   5.6,
+   1.9,
+   0,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "s_wish",
+   7.8,
+   6.1,
+   180,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "s_wish",
+   7.8,
+   1.9,
+   0,
+   {
+    "color": "#c9a878"
+   }
+  ],
+  [
+   "s_linear",
+   5.6,
+   4,
+   0,
+   {
+    "h": 4
+   }
+  ],
+  [
+   "fernbowl",
+   5.6,
+   4,
+   0
+  ],
+  [
+   "bowl",
+   -1,
+   -1.9,
+   0
+  ],
+  [
+   "palm",
+   -9.4,
+   -4.4,
+   0,
+   {
+    "h": 6
+   }
+  ],
+  [
+   "s_vases",
+   -9.8,
+   1.4,
+   90,
+   {
+    "color": "#7f95a3"
+   }
+  ],
+  [
+   "blueart",
+   -10.92,
+   -0.6,
+   90,
+   {
+    "w": 3.4,
+    "h": 3.4,
+    "wall": "W",
+    "y": 3.6
+   }
+  ],
+  [
+   "s_olive",
+   9.2,
+   -4.2,
+   0,
+   {
+    "h": 6.6,
+    "color": "#d9d2c4"
+   }
+  ]
+ ],
+ "note": "An original idea, not a real room. Change any size to match your space."
+}

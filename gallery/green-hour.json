@@ -1,0 +1,227 @@
+{
+ "name": "The Green Hour",
+ "about": "A library that only wakes up after dark",
+ "style": "Moody library",
+ "gallery": true,
+ "size": {
+  "W": 17,
+  "L": 18,
+  "H": 11
+ },
+ "openings": [
+  {
+   "id": "door",
+   "kind": "door",
+   "wall": "S",
+   "from": 12.8,
+   "wide": 3,
+   "high": 6.8
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "wall": "E",
+   "from": 5.4,
+   "wide": 6,
+   "sill": 2,
+   "high": 7
+  }
+ ],
+ "look": {
+  "N": "#33412f",
+  "W": "#33412f",
+  "E": "#33412f",
+  "Nst": "#33412f",
+  "Wst": "#33412f",
+  "Est": "#33412f",
+  "Sst": "#33412f",
+  "plankColor": "#33412f",
+  "Nfin": "bead",
+  "Wfin": "bead",
+  "Efin": "bead",
+  "plank": "bead",
+  "doorC": "#3b2115",
+  "closetC": "#3b2115",
+  "trim": "#2b3728",
+  "base": "#2b3728",
+  "floor": "herring",
+  "ceiling": "#3a4635",
+  "lights": "none",
+  "smooth": true,
+  "night": true
+ },
+ "items": [
+  [
+   "greencase",
+   -4.1,
+   -8.425,
+   0,
+   {
+    "color": "#3b4c38",
+    "h": 10.6
+   }
+  ],
+  [
+   "greencase",
+   4.3,
+   -8.425,
+   0,
+   {
+    "color": "#3b4c38",
+    "h": 10.6,
+    "w": 8
+   }
+  ],
+  [
+   "g_rwine",
+   0,
+   0.6,
+   0,
+   {
+    "w": 9,
+    "d": 13
+   }
+  ],
+  [
+   "g_lounge",
+   -2.9,
+   -1.9,
+   55
+  ],
+  [
+   "g_lounge",
+   2.9,
+   -1.9,
+   305
+  ],
+  [
+   "sofa",
+   0,
+   4.8,
+   180,
+   {
+    "color": "#5e2a1c",
+    "w": 7.4
+   }
+  ],
+  [
+   "s_travtable",
+   0,
+   1,
+   0,
+   {
+    "color": "#6b5038"
+   }
+  ],
+  [
+   "bookstack",
+   -0.8,
+   1,
+   0
+  ],
+  [
+   "candle",
+   0.9,
+   1.1,
+   0
+  ],
+  [
+   "s_flute",
+   -4.8,
+   4.8,
+   0,
+   {
+    "color": "#4a2f1f"
+   }
+  ],
+  [
+   "brasslamp",
+   -4.8,
+   4.8,
+   0
+  ],
+  [
+   "g_arclamp",
+   5.6,
+   4.6,
+   180
+  ],
+  [
+   "g_upright",
+   -7.4,
+   0,
+   90
+  ],
+  [
+   "g_pbench",
+   -5.6,
+   0,
+   90
+  ],
+  [
+   "g_candelabra",
+   -7.3,
+   4.2,
+   0
+  ],
+  [
+   "s_linear",
+   0,
+   0.9,
+   0,
+   {
+    "h": 4.4
+   }
+  ],
+  [
+   "paradise",
+   7,
+   -5.8,
+   0,
+   {
+    "h": 5.6
+   }
+  ],
+  [
+   "g_rugstool",
+   0,
+   -2.6,
+   0
+  ],
+  [
+   "goldframe",
+   -8.44,
+   0,
+   90,
+   {
+    "w": 3.6,
+    "h": 3,
+    "wall": "W",
+    "y": 5.4
+   }
+  ],
+  [
+   "s_halo",
+   -8.25,
+   -3,
+   90,
+   {
+    "color": "#c8a45c",
+    "wall": "W",
+    "y": 6.2
+   }
+  ],
+  [
+   "s_halo",
+   -8.25,
+   3,
+   90,
+   {
+    "color": "#c8a45c",
+    "wall": "W",
+    "y": 6.2
+   }
+  ]
+ ],
+ "note": "An original idea, not a real room. Change any size to match your space."
+}

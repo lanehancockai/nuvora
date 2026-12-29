@@ -1,0 +1,6 @@
+/* Only on a phone. Colors and corners come from app.css */
+.ph{padding:26px 28px}.ph.big{margin:0 var(--gap) var(--gap);background:var(--k);color:var(--w);border-radius:var(--big)}.ph.big h2{margin:0 0 8px}.ph p{margin:0 0 14px;max-width:60ch}.ph.big .go{background:var(--w);color:var(--k)}.ph .go,.ph .plain{min-height:52px;padding:0 24px;font-weight:700}.pp{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}.ph.wall .head{padding-left:0;padding-right:0}
+dialog form{max-height:80dvh;overflow:auto}dialog p{line-height:1.5;margin:0 0 16px}dialog h2{margin-bottom:14px}dialog .row2{position:sticky;bottom:0;background:var(--w);padding:8px 3px 3px}section.ph.wall{padding:32px 28px}
+body{background:#000}#main{background:var(--w)}
+@media(max-width:820px){.ph{padding:22px 18px}section.ph.wall{padding:28px 18px}#frames{bottom:env(safe-area-inset-bottom)}#main{padding-bottom:env(safe-area-inset-bottom)}}
+@media(orientation:landscape){body{padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left)}}

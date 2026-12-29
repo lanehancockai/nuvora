@@ -1,0 +1,236 @@
+{
+ "name": "Adobe Ember",
+ "about": "Clay walls and a fire, with glowing arches on both sides",
+ "style": "Desert adobe",
+ "gallery": true,
+ "size": {
+  "W": 18,
+  "L": 20,
+  "H": 10
+ },
+ "openings": [
+  {
+   "id": "door",
+   "kind": "door",
+   "wall": "S",
+   "from": 13.6,
+   "wide": 3,
+   "high": 6.8
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "wall": "E",
+   "from": 6,
+   "wide": 8,
+   "sill": 1.4,
+   "high": 6.6
+  }
+ ],
+ "look": {
+  "N": "#cf9f7b",
+  "W": "#cf9f7b",
+  "E": "#cf9f7b",
+  "Nst": "#cf9f7b",
+  "Wst": "#cf9f7b",
+  "Est": "#cf9f7b",
+  "Sst": "#cf9f7b",
+  "plankColor": "#cf9f7b",
+  "Nfin": "lime",
+  "Wfin": "lime",
+  "Efin": "lime",
+  "plank": "lime",
+  "doorC": "#6f4327",
+  "closetC": "#6f4327",
+  "trim": "#b98866",
+  "base": "#b98866",
+  "floor": "clay",
+  "ceiling": "#ead9c2",
+  "lights": "none",
+  "smooth": true
+ },
+ "items": [
+  [
+   "s_fire",
+   0,
+   -9.15,
+   0,
+   {
+    "h": 9.9,
+    "w": 6,
+    "color": "#dcbfa0"
+   }
+  ],
+  [
+   "s_niche",
+   -5.7,
+   -9.625,
+   0,
+   {
+    "color": "#d9b393",
+    "h": 5.6,
+    "wall": "N",
+    "y": 1.4
+   }
+  ],
+  [
+   "s_niche",
+   5.7,
+   -9.625,
+   0,
+   {
+    "color": "#d9b393",
+    "h": 5.6,
+    "wall": "N",
+    "y": 1.4
+   }
+  ],
+  [
+   "g_rterra",
+   0,
+   0.4,
+   90,
+   {
+    "w": 9,
+    "d": 13
+   }
+  ],
+  [
+   "s_curve",
+   0,
+   5.2,
+   180,
+   {
+    "color": "#eadfca",
+    "w": 8.4
+   }
+  ],
+  [
+   "s_travtable",
+   0,
+   0.9,
+   0,
+   {
+    "w": 4.6
+   }
+  ],
+  [
+   "strap",
+   -4.9,
+   -1.2,
+   60
+  ],
+  [
+   "strap",
+   4.9,
+   -1.2,
+   300
+  ],
+  [
+   "g_carved",
+   -2.5,
+   -3.6,
+   0
+  ],
+  [
+   "g_pouf",
+   2.5,
+   -3.6,
+   0,
+   {
+    "color": "#8a4b22"
+   }
+  ],
+  [
+   "s_plinth",
+   -5.6,
+   5.4,
+   0
+  ],
+  [
+   "g_tablelamp",
+   -5.6,
+   5.4,
+   0
+  ],
+  [
+   "s_vases",
+   -7.6,
+   1.8,
+   90
+  ],
+  [
+   "s_olive",
+   7.2,
+   8,
+   0,
+   {
+    "h": 8
+   }
+  ],
+  [
+   "paradise",
+   -7.2,
+   -7.4,
+   0,
+   {
+    "h": 5
+   }
+  ],
+  [
+   "g_blankets",
+   3.9,
+   -8.4,
+   0
+  ],
+  [
+   "s_basket",
+   -3,
+   1,
+   0,
+   {
+    "h": 3.4
+   }
+  ],
+  [
+   "s_basket",
+   0,
+   2,
+   0,
+   {
+    "w": 3,
+    "d": 3,
+    "h": 4.4
+   }
+  ],
+  [
+   "s_basket",
+   3,
+   0.4,
+   0,
+   {
+    "h": 2.6
+   }
+  ],
+  [
+   "s_weave",
+   -8.925,
+   0,
+   90,
+   {
+    "w": 4.4,
+    "h": 5,
+    "color": "#a4532f",
+    "wall": "W",
+    "y": 2.8
+   }
+  ],
+  [
+   "bowl",
+   0.5,
+   0.8,
+   0
+  ]
+ ],
+ "note": "An original idea, not a real room. Change any size to match your space."
+}

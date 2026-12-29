@@ -1,0 +1,193 @@
+{
+ "name": "Stone Spring Bath",
+ "about": "A stone tub under a woven sun, warm tile all around",
+ "style": "Desert adobe",
+ "gallery": true,
+ "size": {
+  "W": 14,
+  "L": 14,
+  "H": 10
+ },
+ "openings": [
+  {
+   "id": "door",
+   "kind": "door",
+   "wall": "S",
+   "from": 10,
+   "wide": 3,
+   "high": 6.8
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "wall": "E",
+   "from": 4,
+   "wide": 6,
+   "sill": 3.4,
+   "high": 5
+  }
+ ],
+ "look": {
+  "N": "#c98d68",
+  "W": "#cf9f7b",
+  "E": "#cf9f7b",
+  "Nst": "#c98d68",
+  "Wst": "#cf9f7b",
+  "Est": "#cf9f7b",
+  "Sst": "#cf9f7b",
+  "plankColor": "#cf9f7b",
+  "Nfin": "tile",
+  "Wfin": "lime",
+  "Efin": "lime",
+  "plank": "lime",
+  "doorC": "#6f4327",
+  "closetC": "#6f4327",
+  "trim": "#b98866",
+  "base": "#b98866",
+  "floor": "stone",
+  "ceiling": "#ead9c2",
+  "lights": "none",
+  "smooth": true
+ },
+ "items": [
+  [
+   "s_tub",
+   0,
+   -3.4,
+   0,
+   {
+    "w": 6.4,
+    "d": 3.2
+   }
+  ],
+  [
+   "s_vanity",
+   -6.1,
+   1,
+   90,
+   {
+    "w": 4.8
+   }
+  ],
+  [
+   "mirror",
+   -6.85,
+   1,
+   90,
+   {
+    "w": 3,
+    "h": 3,
+    "wall": "W",
+    "y": 4.4
+   }
+  ],
+  [
+   "s_halo",
+   -6.75,
+   -1.4,
+   90,
+   {
+    "wall": "W",
+    "y": 5.6
+   }
+  ],
+  [
+   "s_halo",
+   -6.75,
+   3.4,
+   90,
+   {
+    "wall": "W",
+    "y": 5.6
+   }
+  ],
+  [
+   "s_niche",
+   -4.8,
+   -6.625,
+   0,
+   {
+    "w": 2.4,
+    "color": "#dcb797",
+    "wall": "N",
+    "y": 2
+   }
+  ],
+  [
+   "s_niche",
+   4.6,
+   -6.625,
+   0,
+   {
+    "w": 2.4,
+    "color": "#dcb797",
+    "wall": "N",
+    "y": 2
+   }
+  ],
+  [
+   "s_basket",
+   0,
+   -3.4,
+   0,
+   {
+    "w": 3.6,
+    "d": 3.6,
+    "h": 4
+   }
+  ],
+  [
+   "g_stump",
+   4.3,
+   -3.6,
+   0
+  ],
+  [
+   "g_candles2",
+   4.3,
+   -3.6,
+   0
+  ],
+  [
+   "g_rsmall",
+   0,
+   0.5,
+   90,
+   {
+    "w": 4,
+    "d": 6
+   }
+  ],
+  [
+   "s_olive",
+   5.4,
+   5.4,
+   0,
+   {
+    "h": 7.6
+   }
+  ],
+  [
+   "s_vases",
+   -4.9,
+   -3.4,
+   0
+  ],
+  [
+   "g_ceramic",
+   5.8,
+   0.8,
+   0,
+   {
+    "color": "#c08a66"
+   }
+  ],
+  [
+   "g_pampas",
+   -5.9,
+   -2,
+   0
+  ]
+ ],
+ "note": "An original idea, not a real room. Change any size to match your space."
+}

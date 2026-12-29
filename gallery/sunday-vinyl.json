@@ -1,0 +1,213 @@
+{
+ "name": "Sunday Vinyl",
+ "about": "Two rust sofas nose to nose and side B playing",
+ "style": "Seventies lounge",
+ "gallery": true,
+ "size": {
+  "W": 18,
+  "L": 18,
+  "H": 9
+ },
+ "openings": [
+  {
+   "id": "door",
+   "kind": "door",
+   "wall": "S",
+   "from": 13.8,
+   "wide": 3,
+   "high": 6.8
+  },
+  {
+   "id": "window",
+   "kind": "window",
+   "wall": "E",
+   "from": 4,
+   "wide": 9,
+   "sill": 1.6,
+   "high": 5.8
+  }
+ ],
+ "look": {
+  "N": "#c9a878",
+  "W": "#c9a878",
+  "E": "#c9a878",
+  "Nst": "#8c4f28",
+  "Wst": "#c9a878",
+  "Est": "#c9a878",
+  "Sst": "#c9a878",
+  "plankColor": "#c9a878",
+  "Nfin": "groove",
+  "Wfin": "paint",
+  "Efin": "paint",
+  "plank": "cover",
+  "doorC": "#7a4a2a",
+  "closetC": "#7a4a2a",
+  "trim": "#8a5a35",
+  "base": "#8a5a35",
+  "floor": "cream",
+  "ceiling": "#e2cfae",
+  "lights": "none",
+  "smooth": true
+ },
+ "items": [
+  [
+   "s_wave",
+   -0.4,
+   0.4,
+   0,
+   {
+    "w": 12,
+    "d": 9.6
+   }
+  ],
+  [
+   "s_ribbed",
+   -0.4,
+   4.2,
+   180,
+   {
+    "w": 7
+   }
+  ],
+  [
+   "s_ribbed",
+   -5.4,
+   -0.5,
+   90,
+   {
+    "color": "#c98a3c",
+    "w": 5.4
+   }
+  ],
+  [
+   "glass",
+   -0.4,
+   0.3,
+   0,
+   {
+    "w": 4.2,
+    "d": 2.8
+   }
+  ],
+  [
+   "s_egg",
+   5.6,
+   -3.4,
+   305
+  ],
+  [
+   "s_record",
+   -1.6,
+   -8.2,
+   0,
+   {
+    "w": 7
+   }
+  ],
+  [
+   "balllamp",
+   -4.3,
+   -8.1,
+   0
+  ],
+  [
+   "snake",
+   3.1,
+   -7.8,
+   0
+  ],
+  [
+   "monstera",
+   7.2,
+   -7.2,
+   0,
+   {
+    "h": 3.8
+   }
+  ],
+  [
+   "caramellamp",
+   4.3,
+   4.6,
+   0
+  ],
+  [
+   "s_flute",
+   -5,
+   4.4,
+   0
+  ],
+  [
+   "bowl",
+   -0.2,
+   0.3,
+   0
+  ],
+  [
+   "bookstack",
+   -1.4,
+   0.4,
+   0
+  ],
+  [
+   "velvetchair",
+   5,
+   1.4,
+   270
+  ],
+  [
+   "steelpend",
+   -0.4,
+   0.3,
+   0,
+   {
+    "h": 3
+   }
+  ],
+  [
+   "s_abstract",
+   -1.6,
+   -8.925,
+   0,
+   {
+    "w": 6.4,
+    "h": 5,
+    "wall": "N",
+    "y": 3
+   }
+  ],
+  [
+   "g_fluffy",
+   2.5,
+   -2.6,
+   0
+  ],
+  [
+   "barcart",
+   -8,
+   -5.4,
+   90
+  ],
+  [
+   "circleposter",
+   -8.96,
+   -1,
+   90,
+   {
+    "wall": "W",
+    "y": 3.4
+   }
+  ],
+  [
+   "shapes",
+   -8.95,
+   2.4,
+   90,
+   {
+    "wall": "W",
+    "y": 3
+   }
+  ]
+ ],
+ "note": "An original idea, not a real room. Change any size to match your space."
+}
